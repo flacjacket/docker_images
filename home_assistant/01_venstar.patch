@@ -29,7 +29,7 @@ index 4947f0357a5..ab3133f622e 100644
          timeout=timeout,
          user=username,
 diff --git a/homeassistant/components/venstar/const.py b/homeassistant/components/venstar/const.py
-index ea2a7142665..f7a5344e1a1 100644
+index 4ba70798503..3200c90e64c 100644
 --- a/homeassistant/components/venstar/const.py
 +++ b/homeassistant/components/venstar/const.py
 @@ -15,6 +15,6 @@ HOLD_MODE_OFF = "off"
@@ -39,7 +39,7 @@ index ea2a7142665..f7a5344e1a1 100644
 -VENSTAR_SLEEP = 1.0
 +VENSTAR_SLEEP = 0.5
  
- LOGGER = logging.getLogger(__name__)
+ LOGGER = logging.getLogger(__package__)
 diff --git a/homeassistant/components/venstar/coordinator.py b/homeassistant/components/venstar/coordinator.py
 index 42dc63f0c74..04d14a01835 100644
 --- a/homeassistant/components/venstar/coordinator.py
